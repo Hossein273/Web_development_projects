@@ -894,12 +894,11 @@
       <div class="wrap">
         <div class="contact-grid">
           <div class="rv">
-            <span class="eyebrow">Start a project</span>
-            <h2>Let's build a platform<br />that drives growth.</h2>
+            <span class="eyebrow">Get in touch</span>
+            <h2>Let's bring your<br />vision to life.</h2>
             <p class="s-lead">
-              Share your business objectives and digital requirements below. Our
-              team will review your scope and follow up within one business day
-              with strategic insights and clear next steps.
+              Tell us about your business and what you need. We'll get back to
+              you within one business day with a free, no-obligation quote.
             </p>
 
             <div class="contact-links">
@@ -913,7 +912,7 @@
                   <b>Email</b><span>ali@northboundwebstudio.com</span>
                 </div></a
               >
-              <a class="c-link" href="tel:+61400000000"
+              <a class="c-link" href="tel:+61414343875"
                 ><span class="ci"
                   ><svg viewBox="0 0 24 24">
                     <path
@@ -941,7 +940,6 @@
               id="startform"
               action="https://api.web3forms.com/submit"
               method="POST"
-              novalidate
             >
               <input
                 type="hidden"
@@ -951,7 +949,7 @@
               <input
                 type="hidden"
                 name="subject"
-                value="New enquiry — Northbound Web Studio"
+                value="New Quote Request — Northbound Web Design &amp; Development"
               />
               <input
                 type="hidden"
@@ -967,75 +965,118 @@
               />
               <div class="form-row">
                 <div class="fg">
-                  <label>Your name</label
-                  ><input
+                  <label for="name">Full name *</label>
+                  <input
                     type="text"
+                    id="name"
                     name="name"
-                    placeholder="Jane Smith"
+                    placeholder="Your full name"
+                    autocomplete="name"
                     required
                   />
                 </div>
+
                 <div class="fg">
-                  <label>Business name</label
-                  ><input
+                  <label for="business_name">Business name</label>
+                  <input
                     type="text"
+                    id="business_name"
                     name="business_name"
-                    placeholder="Jane's Café"
+                    placeholder="Your business name"
+                    autocomplete="organization"
                   />
                 </div>
               </div>
-              <div class="fg">
-                <label>Email</label
-                ><input
-                  type="email"
-                  name="email"
-                  placeholder="jane@example.com"
-                  required
-                />
-              </div>
+
               <div class="form-row">
                 <div class="fg">
-                  <label>Business type</label
-                  ><select name="business_type">
-                    <option value="">Select…</option>
-                    <option>Restaurant / café</option>
-                    <option>Florist / gifts</option>
-                    <option>Mechanic / auto</option>
-                    <option>Shop / retail</option>
-                    <option>Trade / service</option>
-                    <option>Online store</option>
-                    <option>Something else</option>
+                  <label for="email">Email address *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <div class="fg">
+                  <label for="phone">Phone number</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="0400 000 000"
+                    autocomplete="tel"
+                  />
+                </div>
+              </div>
+
+              <div class="fg">
+                <label for="website">Existing website (optional)</label>
+                <input
+                  type="url"
+                  id="website"
+                  name="website"
+                  placeholder="https://yourbusiness.com.au"
+                  autocomplete="url"
+                />
+              </div>
+
+              <div class="form-row">
+                <div class="fg">
+                  <label for="service">Service required *</label>
+                  <select id="service" name="service" required>
+                    <option value="">Select a service…</option>
+                    <option>Web Design &amp; Development</option>
+                    <option>Ecommerce Development</option>
+                    <option>Website Redesign &amp; Migration</option>
+                    <option>Booking &amp; Enquiry Systems</option>
+                    <option>SEO &amp; Performance Optimisation</option>
+                    <option>Website Maintenance &amp; Support</option>
+                    <option>Other / Not sure yet</option>
                   </select>
                 </div>
+
                 <div class="fg">
-                  <label>Budget</label
-                  ><select name="budget">
-                    <option value="">Select…</option>
+                  <label for="budget">Estimated budget (AUD)</label>
+                  <select id="budget" name="budget">
+                    <option value="">Select your budget…</option>
                     <option>Under $1,000</option>
                     <option>$1,000 – $2,500</option>
                     <option>$2,500 – $5,000</option>
-                    <option>$5,000+</option>
+                    <option>$5,000 – $10,000</option>
+                    <option>$10,000+</option>
                     <option>Not sure yet</option>
                   </select>
                 </div>
               </div>
+
               <div class="fg">
-                <label>What do you need?</label
-                ><textarea
+                <label for="message">Tell us about your project *</label>
+                <textarea
+                  id="message"
                   name="message"
-                  placeholder="A new site, a redesign, an online store…"
+                  placeholder="Tell us what you have in mind…"
+                  required
                 ></textarea>
               </div>
+
               <button type="submit" class="btn btn-accent" id="sendbtn">
-                Send enquiry
+                Request My Free Quote
                 <svg viewBox="0 0 24 24">
                   <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
                 </svg>
               </button>
+
               <div class="form-ok" id="formok">
                 <div class="ic">✓</div>
-                <h3>Enquiry sent!</h3>
-                <p>Thanks — I'll be in touch within one business day.</p>
+                <h3>Enquiry received!</h3>
+                <p>
+                  Thank you for contacting Northbound. We'll be in touch within
+                  one business day.
+                </p>
               </div>
             </form>
           </div>
